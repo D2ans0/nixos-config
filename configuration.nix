@@ -77,7 +77,7 @@
   };
 
   # Enable CUPS to print documents.
-  services.printing.enable = true;
+  # services.printing.enable = true;
 
   # Enable touchpad support (enabled default in most desktopManager).
   # services.xserver.libinput.enable = true;
@@ -166,7 +166,7 @@
     # creative
     inkscape
     adwaita-icon-theme # undeclared inkscape dependency, waiting on #447250 in nixpkgs
-    blender
+    pkgsRocm.blender
     # pureref # skipped due to hash mismatch
     gimp
 
@@ -186,6 +186,7 @@
       obs-backgroundremoval
       obs-vkcapture
       obs-pipewire-audio-capture
+      input-overlay
     ];
   };
   programs.dconf.enable = true;
